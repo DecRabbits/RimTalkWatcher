@@ -1,0 +1,27 @@
+{
+  "_readme": "导演台语义分类规则（按顺序包含匹配：world 白名单先救——防天气/婚礼/袭击类被误判成系统提示；system=屏幕外提示/报错/存档类——世界里什么都没发生；player=界面安排类——小人只照安排干活；都不中=兜底世界事件。中英双语，网页改立即生效并写回本文件，改文件重启游戏生效。每行一个词，或用中英文分号「；/;」同行分隔）",
+  "worldPatterns": [
+    "暴雨", "下雨", "降雨", "大雪", "降雪", "暴雪", "寒潮", "热浪", "干旱", "沙尘暴", "雷暴", "日蚀", "闪电",
+    "袭击", "袭击者", "海盗", "掠夺者", "野蛮人", "突袭", "围攻", "伏击", "虫害", "虫巢", "机械族", "瘟疫", "疾病", "流感",
+    "食物中毒", "精神崩溃", "暴走", "狂暴", "火灾", "断电", "停电", "失恋", "婚礼", "订婚", "派对", "聚会", "庆典",
+    "商队", "旅队", "访客", "旅者", "难民", "囚徒", "俘虏", "获救", "被救", "探险", "遗迹", "太空服",
+    "rained", "snowing", "cold snap", "heat wave", "eclipse", "raid", "raiders", "pirates", "sieged",
+    "infestation", "mechanoids", "wedding", "party", "caravan", "visitors", "prisoner", "rescued",
+    "refugee", "solar flare", "blight", "toxic fallout", "wildfire", "tornado"
+  ],
+  "systemPatterns": [
+    "无法", "不能", "不支持", "不可用", "不可建", "无法放置", "位置无效", "需先", "请先",
+    "先研究", "先完成", "材料不足", "缺少材料", "材料不够", "失败", "错误", "非法", "无效", "已取消", "拒绝",
+    "超出范围", "太近", "无法到达", "没有可用的", "暂停中", "自动保存", "正在保存", "存档完成", "已保存",
+    "正在载入", "载入完成", "无法执行", "无法操作", "无法使用", "目标无效",
+    "cannot", "can't", "cannot be", "not supported", "unable to", "unavailable", "requires research",
+    "not enough", "no valid", "invalid", "failed", "must first", "cancelled", "canceled",
+    "out of range", "too close", "unreachable", "paused", "autosaving", "saved", "loading", "loaded"
+  ],
+  "playerOpPatterns": [
+    "玩家安排", "玩家规划", "玩家下令", "玩家建造", "玩家指定", "蓝图", "规划", "划线", "优先级",
+    "种植区", "储存区", "家区", "限定", "允许", "禁止", "标记", "设置为", "取消标记",
+    "blueprint", "blueprints placed", "player designated", "designated zone", "storage zone",
+    "allowed", "forbidden", "priority"
+  ]
+}

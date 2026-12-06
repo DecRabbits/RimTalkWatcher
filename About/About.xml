@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<packageId>rimtalk.watcher</packageId>
+	<name>RimTalk Watcher</name>
+	<author>YourName</author>
+	<modVersion>0.6.41</modVersion>
+	<description>给你的殖民地添一位「旁观叙事者」——她静静看着你的一切，在值得开口的时刻说上一句。
+
+你的殖民地发生过什么，只有你知道？现在有人陪你一起记得。袭击打响时她会实时解说战况；寒冬来临她会感叹一句；某个小人濒临崩溃时她会替他说话；而你常年只造不砍的木材储备，她也会念叨。
+
+她不干预游戏，只是看着——像一个坐在你肩膀上看你玩 RimWorld 的朋友。
+
+━━━━━━━━━━━━━━━━━━━━
+
+▶ 她会说些什么
+
+● 战况解说：交火时像体育解说员一样实时播报——谁在开火、谁被集火、俘虏了几个，短促有力
+● 殖民地观察：资源储备、季节更替、建设进度、研究突破，都用她的口吻聊出来
+● 事件评论：袭击来袭、访客到达、商队离站……大事小事都有她的看法
+● 内心戏：小人极端心情、濒临崩溃、重大成就时，她会替他们发声
+● 打破次元壁：按你电脑的真实时间跟你道早安、午安、晚安；玩得够久还会提醒你休息
+
+▶ 和她聊天
+
+不只是她单方面说——你可以以「玩家」的身份加入对话。在设置里描述一下你是谁（比如「云端俯瞰的神明」或「 Colony 顶头上司」），她就会用对应的态度跟你搭话。
+
+▶ 电影字幕显示
+
+默认采用电影字幕模式：她的每句话都像 COD 过场一样以字幕形式打在屏幕底部，沉浸感拉满。另有底部消息、悬浮面板、信件弹窗、关闭共 5 种显示方式可选。
+
+▶ 语音朗读
+
+她的话可以真的「说出来」：
+● 内置免费语音引擎，开箱即用，可调音量与语速
+● 进阶：填入你自己的云端语音服务地址，让她用你指定的音色说话（含克隆音色支持）
+
+▶ 桌宠（可关）
+
+开启后屏幕角落会住进一位像素小女仆：平时挂机打盹，警报时会向你招手，没事就左走右走逛你的屏幕。可拖拽摆放、可调大小，觉得挡事就一键关闭——默认是关的。
+
+▶ 默认叙事者：大肥鱼
+
+新装默认是一位自称「大肥鱼」的神秘鲸鱼，人格设定齐活、开档即用。不喜欢？名字和人格都能在设置里改成任何你想要的角色。
+
+━━━━━━━━━━━━━━━━━━━━
+
+▶ 前置要求
+
+1. Harmony
+2. Interaction Bubbles
+3. RimTalk（需在 RimTalk 中配好 AI 服务，本模组的发言走它的连接）
+
+▶ 使用提示
+
+● 装好后进「选项 → Mod 设置 → RimTalk Watcher」，先点「检测」确认连接正常，再点「测试 AI」
+● 觉得她话太多或太少？发言间隔、同类话题冷却都可在设置里调
+● 界面支持简体中文与英文</description>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>Jaxe.Bubbles</packageId>
+			<displayName>Interaction Bubbles</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/1516158345</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>cj.rimtalk</packageId>
+			<displayName>RimTalk</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/3551203752</steamWorkshopUrl>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+		<li>Jaxe.Bubbles</li>
+		<li>cj.rimtalk</li>
+	</loadAfter>
+</ModMetaData>

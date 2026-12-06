@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  
+  <!-- ====== 设置面板 ====== -->
+  
+
+
+
+  <!-- ====== 显示模式 ====== -->
+
+  <!-- ====== 频率控制 ====== -->
+  <RimTalkWatcher.Settings.SameEventCooldown>Same Event Cooldown (minutes)</RimTalkWatcher.Settings.SameEventCooldown>
+  <RimTalkWatcher.Settings.AmbientInterval>Ambient comment interval (seconds)</RimTalkWatcher.Settings.AmbientInterval>
+  <RimTalkWatcher.Settings.AttentionToPawns>Attention to colonists (%) — like human curiosity, mostly watches the colony, occasionally drawn to a person</RimTalkWatcher.Settings.AttentionToPawns>
+
+  <!-- ====== 聊天面板 ====== -->
+
+  <!-- ====== 叙事者评论 ====== -->
+
+  <!-- ====== 状态消息 ====== -->
+
+  <!-- ====== Settings panel current UI (wired via .Translate()) ====== -->
+  <RimTalkWatcher.Settings.CustomName>Custom name</RimTalkWatcher.Settings.CustomName>
+  <RimTalkWatcher.Settings.CustomPersonality>Personality description</RimTalkWatcher.Settings.CustomPersonality>
+  <RimTalkWatcher.Settings.ShowCustomPersonality>Edit personality (checked = your text is injected; unchecked = Fully custom uses Dafeiyu's built-in persona / Auto-detect uses the game storyteller's description)</RimTalkWatcher.Settings.ShowCustomPersonality>
+  <RimTalkWatcher.Settings.GlobalCooldownMin>Minimum speaking interval (seconds, eager when interested)</RimTalkWatcher.Settings.GlobalCooldownMin>
+  <RimTalkWatcher.Settings.GlobalCooldown>Maximum speaking interval (seconds, quiet when calm)</RimTalkWatcher.Settings.GlobalCooldown>
+  <RimTalkWatcher.Settings.EnableAmbient>Enable ambient comments (idle chatter)</RimTalkWatcher.Settings.EnableAmbient>
+  <RimTalkWatcher.Settings.EnableDebug>Enable debug mode</RimTalkWatcher.Settings.EnableDebug>
+  <RimTalkWatcher.Settings.DetectApi>Check RimTalk API configuration</RimTalkWatcher.Settings.DetectApi>
+  <RimTalkWatcher.Settings.TestDisplay>Test display — show one hardcoded comment</RimTalkWatcher.Settings.TestDisplay>
+  <RimTalkWatcher.Settings.EnableTts>Enable narration (edge-tts online; silent skip when offline)</RimTalkWatcher.Settings.EnableTts>
+  <RimTalkWatcher.Settings.TtsVolume>Narration volume</RimTalkWatcher.Settings.TtsVolume>
+  <RimTalkWatcher.Settings.TtsRateOffset>Speech rate (-50~+30; cloud = local tempo shift, timbre preserved; edge = server-side)</RimTalkWatcher.Settings.TtsRateOffset>
+  <RimTalkWatcher.Settings.TestTts>Test narration — speak one emotional comment</RimTalkWatcher.Settings.TestTts>
+  <RimTalkWatcher.Settings.SubtitleBottomMargin>Subtitle bottom margin (auto-lifts when a pawn is selected)</RimTalkWatcher.Settings.SubtitleBottomMargin>
+  <RimTalkWatcher.Settings.CloudTtsEnable>Cloud engine (CosyVoice cloned voice; falls back to edge-tts on failure)</RimTalkWatcher.Settings.CloudTtsEnable>
+  <RimTalkWatcher.Settings.CloudTtsEndpoint>Service endpoint (workspace MaaS domain)</RimTalkWatcher.Settings.CloudTtsEndpoint>
+  <RimTalkWatcher.Settings.CloudTtsApiKey>API key (encrypted on this machine, never shown, typing replaces it)</RimTalkWatcher.Settings.CloudTtsApiKey>
+  <RimTalkWatcher.Settings.CloudTtsVoiceId>Cloned voice ID</RimTalkWatcher.Settings.CloudTtsVoiceId>
+  <RimTalkWatcher.Settings.CloudTtsHint>Tip: cloud rate is fixed at 1.0 (speed-up shifts the cloned timbre); onomatopoeia is auto-filtered; offline or errors fall back to edge-tts.</RimTalkWatcher.Settings.CloudTtsHint>
+  <RimTalkWatcher.Settings.TestAI>Test AI — trigger one AI call</RimTalkWatcher.Settings.TestAI>
+  <RimTalkWatcher.Settings.NarratorMode.DefaultFish>Auto (Dafeiyu) - Dafeiyu takes over fully, zero config</RimTalkWatcher.Settings.NarratorMode.DefaultFish>
+  <RimTalkWatcher.Settings.NarratorMode.AutoDetect>Auto (Storyteller) - follows the game storyteller (Cassandra / Randy / Phoebe), auto-switches</RimTalkWatcher.Settings.NarratorMode.AutoDetect>
+  <RimTalkWatcher.Settings.NarratorMode.CustomName>Custom (auto intro)</RimTalkWatcher.Settings.NarratorMode.CustomName>
+  <RimTalkWatcher.Settings.NarratorMode.FullCustom>Fully custom</RimTalkWatcher.Settings.NarratorMode.FullCustom>
+  <RimTalkWatcher.Settings.AutoModeLocked>Auto mode: name and persona are managed by the system (Storyteller mode follows the game storyteller and auto-switches; Dafeiyu mode uses the default persona). To set your own name/persona, switch to Custom or Fully custom.</RimTalkWatcher.Settings.AutoModeLocked>
+  <RimTalkWatcher.Settings.DisplayMode.BottomMessage>Bottom-scroll message (non-intrusive)</RimTalkWatcher.Settings.DisplayMode.BottomMessage>
+  <RimTalkWatcher.Settings.DisplayMode.FloatingPanel>Floating panel (draggable)</RimTalkWatcher.Settings.DisplayMode.FloatingPanel>
+  <RimTalkWatcher.Settings.DisplayMode.Letter>Letter popup</RimTalkWatcher.Settings.DisplayMode.Letter>
+  <RimTalkWatcher.Settings.DisplayMode.Closed>Off (hide everything)</RimTalkWatcher.Settings.DisplayMode.Closed>
+  <RimTalkWatcher.Settings.DisplayMode.Subtitle>Cinematic subtitles (CoD-style, bottom center)</RimTalkWatcher.Settings.DisplayMode.Subtitle>
+  <RimTalkWatcher.Settings.DefaultName>Watcher</RimTalkWatcher.Settings.DefaultName>
+  <RimTalkWatcher.Settings.ClickToDetect>(click to check)</RimTalkWatcher.Settings.ClickToDetect>
+  <RimTalkWatcher.Settings.NotCalled>(not called yet)</RimTalkWatcher.Settings.NotCalled>
+  <RimTalkWatcher.Settings.LastAiResult>Last AI result:</RimTalkWatcher.Settings.LastAiResult>
+  <RimTalkWatcher.Settings.Tip1>  1. Expand "Debug &amp; testing" and click "Check RimTalk API configuration" to confirm the API key is readable</RimTalkWatcher.Settings.Tip1>
+  <RimTalkWatcher.Settings.Tip2>  2. Click "Test AI" to confirm the AI can reply</RimTalkWatcher.Settings.Tip2>
+  <RimTalkWatcher.Settings.Tip3>  3. Defaults are Dafeiyu mode + cinematic subtitles — works out of the box</RimTalkWatcher.Settings.Tip3>
+  <RimTalkWatcher.Settings.Tip4>  4. Display mode "Off" shows nothing</RimTalkWatcher.Settings.Tip4>
+  <RimTalkWatcher.Settings.Tip5>  5. Shorten the ambient interval (e.g. 60 seconds) to see idle chatter sooner</RimTalkWatcher.Settings.Tip5>
+  <RimTalkWatcher.Settings.SuccessPrefix>✅ </RimTalkWatcher.Settings.SuccessPrefix>
+  <RimTalkWatcher.Settings.ApiKeyMissing>❌ API key not set! Please configure the API in RimTalk's settings first.</RimTalkWatcher.Settings.ApiKeyMissing>
+  <RimTalkWatcher.Settings.AiEmptyResult>❌ AI returned empty (API config / network issue)</RimTalkWatcher.Settings.AiEmptyResult>
+  <RimTalkWatcher.Settings.AiTimeout>❌ AI timed out (network or endpoint unreachable)</RimTalkWatcher.Settings.AiTimeout>
+  <RimTalkWatcher.Settings.AiTesting>⏳ Testing AI…</RimTalkWatcher.Settings.AiTesting>
+  <RimTalkWatcher.Settings.AiNotStarted>❌ AI request not started (API key missing or unreadable)</RimTalkWatcher.Settings.AiNotStarted>
+  <RimTalkWatcher.Settings.Exception>❌ Exception:</RimTalkWatcher.Settings.Exception>
+  <RimTalkWatcher.Settings.ReadFailed>❌ Read failed:</RimTalkWatcher.Settings.ReadFailed>
+  <RimTalkWatcher.Settings.TestComment>🧪 Test comment! If you can see this message, the display path works.</RimTalkWatcher.Settings.TestComment>
+  <RimTalkWatcher.Settings.TestAiMessage>You are a RimWorld observer. Comment on what you see in one sentence. Keep it short, no more than 50 words.</RimTalkWatcher.Settings.TestAiMessage>
+
+  <!-- ====== Dialogue (Plan B) channel system ====== -->
+  <RimTalkWatcher.Settings.EnableDialogue>Enable dialogue with the narrator (input bar in overlay / subtitle mode)</RimTalkWatcher.Settings.EnableDialogue>
+  <RimTalkWatcher.Settings.EnableMeta>Break the 4th wall: real-time greetings &amp; playtime reminders (uses your local clock)</RimTalkWatcher.Settings.EnableMeta>
+  <RimTalkWatcher.Settings.PlayerIdentityDesc>Player identity description (how the AI sees you; optional)</RimTalkWatcher.Settings.PlayerIdentityDesc>
+  <RimTalkWatcher.Dialogue.Send>Send</RimTalkWatcher.Dialogue.Send>
+  <RimTalkWatcher.Dialogue.ThinkingIn>{0} is thinking…</RimTalkWatcher.Dialogue.ThinkingIn>
+  <RimTalkWatcher.Dialogue.You>You</RimTalkWatcher.Dialogue.You>
+
+  <!-- ====== Subtitle-mode chat input (v0.6.25) ====== -->
+  <RimTalkWatcher.Settings.SubtitleInput>Subtitle-mode chat input (cycle the bubble icon at the bottom-right in game)</RimTalkWatcher.Settings.SubtitleInput>
+  <RimTalkWatcher.Settings.SubtitleInput.Off>Off</RimTalkWatcher.Settings.SubtitleInput.Off>
+  <RimTalkWatcher.Settings.SubtitleInput.Always>Input bar always visible</RimTalkWatcher.Settings.SubtitleInput.Always>
+  <RimTalkWatcher.Settings.SubtitleInput.Hover>Hover a subtitle to show</RimTalkWatcher.Settings.SubtitleInput.Hover>
+  <RimTalkWatcher.SubtitleChat.Mode.Off>Subtitle chat: off (click for always-visible input)</RimTalkWatcher.SubtitleChat.Mode.Off>
+  <RimTalkWatcher.SubtitleChat.Mode.Always>Subtitle chat: input always visible (click for hover-to-show)</RimTalkWatcher.SubtitleChat.Mode.Always>
+  <RimTalkWatcher.SubtitleChat.Mode.Hover>Subtitle chat: hover a subtitle to show input (click to disable)</RimTalkWatcher.SubtitleChat.Mode.Hover>
+
+  <!-- ====== Overlay appearance (RimTalk style) ====== -->
+  <RimTalkWatcher.Settings>Settings</RimTalkWatcher.Settings>
+  <RimTalkWatcher.Overlay.ResizeTip>Drag to resize</RimTalkWatcher.Overlay.ResizeTip>
+  <RimTalkWatcher.Overlay.Close>Close</RimTalkWatcher.Overlay.Close>
+  <RimTalkWatcher.Settings.ReopenOverlay>Reopen floating overlay</RimTalkWatcher.Settings.ReopenOverlay>
+  <RimTalkWatcher.Settings.OverlayOpacity>Opacity</RimTalkWatcher.Settings.OverlayOpacity>
+  <RimTalkWatcher.Settings.OverlayFontSize>Font size</RimTalkWatcher.Settings.OverlayFontSize>
+  <RimTalkWatcher.Settings.Close>Close</RimTalkWatcher.Settings.Close>
+
+  <!-- ====== Settings panel sections (collapsible) ====== -->
+  <RimTalkWatcher.Settings.Section.Narrator>Narrator (who speaks)</RimTalkWatcher.Settings.Section.Narrator>
+  <RimTalkWatcher.Settings.Section.Display>Display (how it's shown)</RimTalkWatcher.Settings.Section.Display>
+  <RimTalkWatcher.Settings.Section.Pace>Speaking pace</RimTalkWatcher.Settings.Section.Pace>
+  <RimTalkWatcher.Settings.Section.Dialogue>Dialogue (chat with the narrator)</RimTalkWatcher.Settings.Section.Dialogue>
+  <RimTalkWatcher.Settings.Section.Tts>Voice narration (Dafeiyu speaks)</RimTalkWatcher.Settings.Section.Tts>
+  <RimTalkWatcher.Settings.Section.Pet>Desk pet (in-game maid, off by default)</RimTalkWatcher.Settings.Section.Pet>
+  <RimTalkWatcher.Settings.Section.Debug>Debug &amp; testing</RimTalkWatcher.Settings.Section.Debug>
+  <RimTalkWatcher.Settings.Section.Tips>Usage tips</RimTalkWatcher.Settings.Section.Tips>
+
+  <!-- ====== Pet ====== -->
+  <RimTalkWatcher.Settings.EnablePet>Enable desk pet (in-game maid, off by default)</RimTalkWatcher.Settings.EnablePet>
+  <RimTalkWatcher.Settings.PetScale>Pet size</RimTalkWatcher.Settings.PetScale>
+
+  <!-- ====== One-click diagnostics export ====== -->
+  <RimTalkWatcher.Settings.ExportDiag>Export diagnostics (click this when RimTalk works but this mod fails; file is on your Desktop)</RimTalkWatcher.Settings.ExportDiag>
+  <RimTalkWatcher.Settings.DiagExported>✅ Diagnostics exported (send this file to the community/issue area for support):\n{0}</RimTalkWatcher.Settings.DiagExported>
+  <RimTalkWatcher.Settings.DiagFailed>❌ Export failed:</RimTalkWatcher.Settings.DiagFailed>
+  <RimTalkWatcher.Settings.TestAiScene>All is calm in the colony today: three colonists are farming, a cat is sunbathing.</RimTalkWatcher.Settings.TestAiScene>
+
+  <!-- ====== Custom API (direct override) ====== -->
+  <RimTalkWatcher.Settings.Section.CustomApi>Custom API (override RimTalk config)</RimTalkWatcher.Settings.Section.CustomApi>
+  <RimTalkWatcher.Settings.AiSource>AI source: {0}</RimTalkWatcher.Settings.AiSource>
+  <RimTalkWatcher.Settings.AiSourceFollow>Following RimTalk (auto-inherited — switching provider in RimTalk applies instantly) → </RimTalkWatcher.Settings.AiSourceFollow>
+  <RimTalkWatcher.Settings.AiSourceCustom>Custom override active (bypasses RimTalk config) → </RimTalkWatcher.Settings.AiSourceCustom>
+  <RimTalkWatcher.Settings.UseCustomApi>Enable custom API (overrides RimTalk's config)</RimTalkWatcher.Settings.UseCustomApi>
+  <RimTalkWatcher.Settings.CustomApiEndpoint>Endpoint (bare hosts get /v1/chat/completions appended)</RimTalkWatcher.Settings.CustomApiEndpoint>
+  <RimTalkWatcher.Settings.CustomApiKey>API key (encrypted on this machine, never shown, typing replaces it; leave untouched for local = no auth)</RimTalkWatcher.Settings.CustomApiKey>
+  <RimTalkWatcher.Settings.KeySet>Configured (encrypted, not viewable/copyable; type a new value below to replace)</RimTalkWatcher.Settings.KeySet>
+  <RimTalkWatcher.Settings.KeyNotSet>Not configured; type below to store it encrypted</RimTalkWatcher.Settings.KeyNotSet>
+  <RimTalkWatcher.Settings.ClearKey>Clear key (Player2 falls back to auto handshake; local services to no auth)</RimTalkWatcher.Settings.ClearKey>
+  <RimTalkWatcher.Settings.CustomApiModel>Model name (placeholder names fine for local apps)</RimTalkWatcher.Settings.CustomApiModel>
+  <RimTalkWatcher.Settings.CustomApiHint>Examples: local Player2 = http://localhost:4315 (leave the key empty; it is fetched from the local app automatically); Ollama = http://localhost:11434/v1; LM Studio = http://localhost:1234; any OpenAI-compatible endpoint/relay. Keys are stored and echoed in plain text — mask them before sharing screenshots. Click "Test AI" to verify.</RimTalkWatcher.Settings.CustomApiHint>
+  <RimTalkWatcher.Settings.CustomApiNotActive>⚠ Endpoint is empty — the override is not active; it activates once you fill in the endpoint</RimTalkWatcher.Settings.CustomApiNotActive>
+
+  <!-- ====== Knowledge (assertion layer) ====== -->
+  <RimTalkWatcher.Settings.Section.Knowledge>Common sense (persistent colony memory)</RimTalkWatcher.Settings.Section.Knowledge>
+  <RimTalkWatcher.Settings.EnableKnowledge>Learn common sense from events (rule-based, zero cost)</RimTalkWatcher.Settings.EnableKnowledge>
+  <RimTalkWatcher.Settings.EnableKnowledgeAi>Daily AI summary of yesterday's events (at most 1 extra AI call per game day)</RimTalkWatcher.Settings.EnableKnowledgeAi>
+
+  <!-- ====== Web director console ====== -->
+  <RimTalkWatcher.Settings.Section.Web>Dafeiyu Plus (EXPERIMENTAL)</RimTalkWatcher.Settings.Section.Web>
+  <RimTalkWatcher.Settings.EnableWeb>Enable Dafeiyu Plus (experimental; binds to 127.0.0.1 only; off = legacy lightweight mode)</RimTalkWatcher.Settings.EnableWeb>
+  <RimTalkWatcher.Settings.WebPort>Port</RimTalkWatcher.Settings.WebPort>
+  <RimTalkWatcher.Settings.WebPortDirty>Port applies ~0.6s after you stop dragging (or toggle the checkbox)</RimTalkWatcher.Settings.WebPortDirty>
+  <RimTalkWatcher.Settings.WebUrl>Open in browser:</RimTalkWatcher.Settings.WebUrl>
+  <RimTalkWatcher.Settings.WebOpen>Open the console page (default browser)</RimTalkWatcher.Settings.WebOpen>
+</LanguageData>

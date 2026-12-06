@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- ====== 设置面板 ====== -->
+
+
+
+
+  <!-- ====== 显示模式 ====== -->
+
+  <!-- ====== 频率控制 ====== -->
+  <RimTalkWatcher.Settings.SameEventCooldown>同类事件冷却（分钟）</RimTalkWatcher.Settings.SameEventCooldown>
+  <RimTalkWatcher.Settings.AmbientInterval>环境评论间隔（秒）</RimTalkWatcher.Settings.AmbientInterval>
+  <RimTalkWatcher.Settings.AttentionToPawns>对小人的关注权重（%）——像人类的好奇心：多数时候看殖民地全局，偶尔被某个人吸引注意力</RimTalkWatcher.Settings.AttentionToPawns>
+
+  <!-- ====== 聊天面板 ====== -->
+
+  <!-- ====== 叙事者评论 ====== -->
+
+  <!-- ====== 状态消息 ====== -->
+
+  <!-- ====== 设置面板当前 UI（已真正接入 .Translate()） ====== -->
+  <RimTalkWatcher.Settings.CustomName>自定义名称</RimTalkWatcher.Settings.CustomName>
+  <RimTalkWatcher.Settings.CustomPersonality>自定义人格描述</RimTalkWatcher.Settings.CustomPersonality>
+  <RimTalkWatcher.Settings.ShowCustomPersonality>编辑人格描述（勾选才注入自定义人格；不勾=完全自定义用大肥鱼默认人格 / 自动识别用游戏叙事者简介）</RimTalkWatcher.Settings.ShowCustomPersonality>
+  <RimTalkWatcher.Settings.GlobalCooldownMin>最短发言间隔（秒，感兴趣时更活跃）</RimTalkWatcher.Settings.GlobalCooldownMin>
+  <RimTalkWatcher.Settings.GlobalCooldown>最长发言间隔（秒，平静时更安静）</RimTalkWatcher.Settings.GlobalCooldown>
+  <RimTalkWatcher.Settings.EnableAmbient>启用环境评论（无事时偶尔吐槽）</RimTalkWatcher.Settings.EnableAmbient>
+  <RimTalkWatcher.Settings.EnableDebug>启用调试模式</RimTalkWatcher.Settings.EnableDebug>
+  <RimTalkWatcher.Settings.DetectApi>检测 RimTalk API 配置</RimTalkWatcher.Settings.DetectApi>
+  <RimTalkWatcher.Settings.TestDisplay>测试显示 — 直接弹一条硬编码评论</RimTalkWatcher.Settings.TestDisplay>
+  <RimTalkWatcher.Settings.EnableTts>启用朗读（edge-tts 在线合成，断网时自动静默跳过）</RimTalkWatcher.Settings.EnableTts>
+  <RimTalkWatcher.Settings.TtsVolume>朗读音量</RimTalkWatcher.Settings.TtsVolume>
+  <RimTalkWatcher.Settings.TtsRateOffset>整体语速（-50~+30；云端=本地变速不变声线，edge=合成端调速）</RimTalkWatcher.Settings.TtsRateOffset>
+  <RimTalkWatcher.Settings.TestTts>测试朗读 — 播报一条带情绪的评论</RimTalkWatcher.Settings.TestTts>
+  <RimTalkWatcher.Settings.SubtitleBottomMargin>字幕距屏幕底部（选中小人时自动再抬高）</RimTalkWatcher.Settings.SubtitleBottomMargin>
+  <RimTalkWatcher.Settings.CloudTtsEnable>云端引擎（CosyVoice 复刻音色，失败自动回退 edge-tts）</RimTalkWatcher.Settings.CloudTtsEnable>
+  <RimTalkWatcher.Settings.CloudTtsEndpoint>服务端点（workspace MaaS 域名）</RimTalkWatcher.Settings.CloudTtsEndpoint>
+  <RimTalkWatcher.Settings.CloudTtsApiKey>API Key（本机加密存储 · 不回显 · 输入即覆盖）</RimTalkWatcher.Settings.CloudTtsApiKey>
+  <RimTalkWatcher.Settings.CloudTtsVoiceId>复刻音色 ID</RimTalkWatcher.Settings.CloudTtsVoiceId>
+  <RimTalkWatcher.Settings.CloudTtsHint>提示：云端语速恒定 1.0（克隆音色加速会变声）；拟声词自动滤除；断网或出错自动降级 edge-tts。</RimTalkWatcher.Settings.CloudTtsHint>
+  <RimTalkWatcher.Settings.TestAI>测试 AI — 手动触发一次 AI 调用</RimTalkWatcher.Settings.TestAI>
+  <RimTalkWatcher.Settings.NarratorMode.DefaultFish>自动（大肥鱼）——大肥鱼全权接管，无需配置</RimTalkWatcher.Settings.NarratorMode.DefaultFish>
+  <RimTalkWatcher.Settings.NarratorMode.AutoDetect>自动（叙事者）——跟随游戏叙事者（Cassandra / Randy / Phoebe），自动更换</RimTalkWatcher.Settings.NarratorMode.AutoDetect>
+  <RimTalkWatcher.Settings.NarratorMode.CustomName>自定义（自动介绍）</RimTalkWatcher.Settings.NarratorMode.CustomName>
+  <RimTalkWatcher.Settings.NarratorMode.FullCustom>完全自定义</RimTalkWatcher.Settings.NarratorMode.FullCustom>
+  <RimTalkWatcher.Settings.AutoModeLocked>自动模式：名字与人格由系统接管（叙事者档跟随游戏叙事者自动更换；大肥鱼档用默认人格）。想自己起名字/写人格 → 切到「自定义」或「完全自定义」。</RimTalkWatcher.Settings.AutoModeLocked>
+  <RimTalkWatcher.Settings.DisplayMode.BottomMessage>底部滚动消息（不打扰）</RimTalkWatcher.Settings.DisplayMode.BottomMessage>
+  <RimTalkWatcher.Settings.DisplayMode.FloatingPanel>悬浮叠加面板（可拖动）</RimTalkWatcher.Settings.DisplayMode.FloatingPanel>
+  <RimTalkWatcher.Settings.DisplayMode.Letter>信件弹出</RimTalkWatcher.Settings.DisplayMode.Letter>
+  <RimTalkWatcher.Settings.DisplayMode.Closed>关闭（不显示）</RimTalkWatcher.Settings.DisplayMode.Closed>
+  <RimTalkWatcher.Settings.DisplayMode.Subtitle>电影字幕（使命召唤风，底部居中）</RimTalkWatcher.Settings.DisplayMode.Subtitle>
+  <RimTalkWatcher.Settings.DefaultName>观察者</RimTalkWatcher.Settings.DefaultName>
+  <RimTalkWatcher.Settings.ClickToDetect>(点击检测)</RimTalkWatcher.Settings.ClickToDetect>
+  <RimTalkWatcher.Settings.NotCalled>(尚未调用)</RimTalkWatcher.Settings.NotCalled>
+  <RimTalkWatcher.Settings.LastAiResult>上次 AI 结果：</RimTalkWatcher.Settings.LastAiResult>
+  <RimTalkWatcher.Settings.Tip1>  1. 展开「调试与测试」，点「检测 RimTalk API 配置」确认 API Key 可读</RimTalkWatcher.Settings.Tip1>
+  <RimTalkWatcher.Settings.Tip2>  2. 点「测试 AI」确认 AI 能回复</RimTalkWatcher.Settings.Tip2>
+  <RimTalkWatcher.Settings.Tip3>  3. 默认已是大肥鱼模式 + 电影字幕，开箱即用</RimTalkWatcher.Settings.Tip3>
+  <RimTalkWatcher.Settings.Tip4>  4. 显示模式选了「关闭」就不会弹任何东西</RimTalkWatcher.Settings.Tip4>
+  <RimTalkWatcher.Settings.Tip5>  5. 环境评论间隔调短（如 60 秒）可更快看到闲谈</RimTalkWatcher.Settings.Tip5>
+  <RimTalkWatcher.Settings.SuccessPrefix>✅ </RimTalkWatcher.Settings.SuccessPrefix>
+  <RimTalkWatcher.Settings.ApiKeyMissing>❌ API Key 未设置！请先在 RimTalk 的设置中配置 API。</RimTalkWatcher.Settings.ApiKeyMissing>
+  <RimTalkWatcher.Settings.AiEmptyResult>❌ AI 返回为空（API 配置/网络问题）</RimTalkWatcher.Settings.AiEmptyResult>
+  <RimTalkWatcher.Settings.AiTimeout>❌ AI 超时（网络或端点不可达）</RimTalkWatcher.Settings.AiTimeout>
+  <RimTalkWatcher.Settings.AiTesting>⏳ AI 测试中…</RimTalkWatcher.Settings.AiTesting>
+  <RimTalkWatcher.Settings.AiNotStarted>❌ AI 请求未发起（API Key 未配置或读取失败）</RimTalkWatcher.Settings.AiNotStarted>
+  <RimTalkWatcher.Settings.Exception>❌ 异常：</RimTalkWatcher.Settings.Exception>
+  <RimTalkWatcher.Settings.ReadFailed>❌ 读取失败：</RimTalkWatcher.Settings.ReadFailed>
+  <RimTalkWatcher.Settings.TestComment>🧪 测试评论！如果你能看到这条消息，说明显示通路是好的。</RimTalkWatcher.Settings.TestComment>
+  <RimTalkWatcher.Settings.TestAiMessage>你是一个 RimWorld 观察者。请用一句话吐槽你看到的情况。保持简短，不超过 50 字。</RimTalkWatcher.Settings.TestAiMessage>
+
+  <!-- ====== 对话（方案 B）频道系统 ====== -->
+  <RimTalkWatcher.Settings.EnableDialogue>启用与叙事者对话（悬浮窗/字幕模式输入行）</RimTalkWatcher.Settings.EnableDialogue>
+  <RimTalkWatcher.Settings.EnableMeta>打破次元壁：早中晚问候 + 游戏时长提醒（读取本机现实时间）</RimTalkWatcher.Settings.EnableMeta>
+  <RimTalkWatcher.Settings.PlayerIdentityDesc>玩家身份描述（AI 眼中的你，可留空）</RimTalkWatcher.Settings.PlayerIdentityDesc>
+  <RimTalkWatcher.Dialogue.Send>发送</RimTalkWatcher.Dialogue.Send>
+  <RimTalkWatcher.Dialogue.ThinkingIn>{0}思考中…</RimTalkWatcher.Dialogue.ThinkingIn>
+  <RimTalkWatcher.Dialogue.You>你</RimTalkWatcher.Dialogue.You>
+
+  <!-- ====== 字幕模式对话输入（v0.6.25） ====== -->
+  <RimTalkWatcher.Settings.SubtitleInput>字幕模式对话输入（游戏内右下角气泡图标可三挡轮换）</RimTalkWatcher.Settings.SubtitleInput>
+  <RimTalkWatcher.Settings.SubtitleInput.Off>关闭</RimTalkWatcher.Settings.SubtitleInput.Off>
+  <RimTalkWatcher.Settings.SubtitleInput.Always>输入框常开</RimTalkWatcher.Settings.SubtitleInput.Always>
+  <RimTalkWatcher.Settings.SubtitleInput.Hover>悬停字幕唤出</RimTalkWatcher.Settings.SubtitleInput.Hover>
+  <RimTalkWatcher.SubtitleChat.Mode.Off>字幕对话：关（点击开启输入框常开）</RimTalkWatcher.SubtitleChat.Mode.Off>
+  <RimTalkWatcher.SubtitleChat.Mode.Always>字幕对话：输入框常开（点击切换为悬停字幕唤出）</RimTalkWatcher.SubtitleChat.Mode.Always>
+  <RimTalkWatcher.SubtitleChat.Mode.Hover>字幕对话：悬停字幕唤出输入框（点击关闭）</RimTalkWatcher.SubtitleChat.Mode.Hover>
+
+  <!-- ====== 悬浮窗外观（RimTalk 风格） ====== -->
+  <RimTalkWatcher.Settings>设置</RimTalkWatcher.Settings>
+  <RimTalkWatcher.Overlay.ResizeTip>拖拽调整大小</RimTalkWatcher.Overlay.ResizeTip>
+  <RimTalkWatcher.Overlay.Close>关闭</RimTalkWatcher.Overlay.Close>
+  <RimTalkWatcher.Settings.ReopenOverlay>重新打开悬浮窗</RimTalkWatcher.Settings.ReopenOverlay>
+  <RimTalkWatcher.Settings.OverlayOpacity>透明度</RimTalkWatcher.Settings.OverlayOpacity>
+  <RimTalkWatcher.Settings.OverlayFontSize>字体大小</RimTalkWatcher.Settings.OverlayFontSize>
+  <RimTalkWatcher.Settings.Close>关闭</RimTalkWatcher.Settings.Close>
+
+  <!-- ====== 设置面板分组标题 ====== -->
+  <RimTalkWatcher.Settings.Section.Narrator>叙事者（谁在说话）</RimTalkWatcher.Settings.Section.Narrator>
+  <RimTalkWatcher.Settings.Section.Display>显示（怎么说出来）</RimTalkWatcher.Settings.Section.Display>
+  <RimTalkWatcher.Settings.Section.Pace>发言节奏</RimTalkWatcher.Settings.Section.Pace>
+  <RimTalkWatcher.Settings.Section.Dialogue>对话（和叙事者聊天）</RimTalkWatcher.Settings.Section.Dialogue>
+  <RimTalkWatcher.Settings.Section.Tts>语音朗读（大肥鱼开口说话）</RimTalkWatcher.Settings.Section.Tts>
+  <RimTalkWatcher.Settings.Section.Pet>桌宠（游戏内小女仆，默认关）</RimTalkWatcher.Settings.Section.Pet>
+  <RimTalkWatcher.Settings.Section.Debug>调试与测试</RimTalkWatcher.Settings.Section.Debug>
+  <RimTalkWatcher.Settings.Section.Tips>使用提示</RimTalkWatcher.Settings.Section.Tips>
+
+  <!-- ====== 桌宠 ====== -->
+  <RimTalkWatcher.Settings.EnablePet>启用桌宠（游戏内小女仆，默认关闭）</RimTalkWatcher.Settings.EnablePet>
+  <RimTalkWatcher.Settings.PetScale>桌宠大小</RimTalkWatcher.Settings.PetScale>
+
+  <!-- ====== 一键诊断导出 ====== -->
+  <RimTalkWatcher.Settings.ExportDiag>一键导出诊断（RimTalk 正常但本 mod 异常时点这个，文件在桌面）</RimTalkWatcher.Settings.ExportDiag>
+  <RimTalkWatcher.Settings.DiagExported>✅ 诊断已导出（可直接把该文件发到交流群/反馈区）：\n{0}</RimTalkWatcher.Settings.DiagExported>
+  <RimTalkWatcher.Settings.DiagFailed>❌ 导出失败：</RimTalkWatcher.Settings.DiagFailed>
+  <RimTalkWatcher.Settings.TestAiScene>今天殖民地一切平静，三个殖民者在种田，一只猫在晒太阳。</RimTalkWatcher.Settings.TestAiScene>
+
+  <!-- ====== 自定义 API（直连覆盖） ====== -->
+  <RimTalkWatcher.Settings.Section.CustomApi>自定义 API（直连覆盖 RimTalk 配置）</RimTalkWatcher.Settings.Section.CustomApi>
+  <RimTalkWatcher.Settings.AiSource>当前 AI 来源：{0}</RimTalkWatcher.Settings.AiSource>
+  <RimTalkWatcher.Settings.AiSourceFollow>跟随 RimTalk（自动继承，RimTalk 侧一键切 Provider 即时生效）→ </RimTalkWatcher.Settings.AiSourceFollow>
+  <RimTalkWatcher.Settings.AiSourceCustom>自定义直连覆盖生效（绕过 RimTalk 配置）→ </RimTalkWatcher.Settings.AiSourceCustom>
+  <RimTalkWatcher.Settings.UseCustomApi>启用自定义 API（覆盖 RimTalk 的配置）</RimTalkWatcher.Settings.UseCustomApi>
+  <RimTalkWatcher.Settings.CustomApiEndpoint>端点（裸域名自动补 /v1/chat/completions）</RimTalkWatcher.Settings.CustomApiEndpoint>
+  <RimTalkWatcher.Settings.CustomApiKey>API 密钥（本机加密存储 · 不回显 · 输入即覆盖；本地服务不输 = 无鉴权）</RimTalkWatcher.Settings.CustomApiKey>
+  <RimTalkWatcher.Settings.KeySet>已配置（加密保存 · 不可查看/复制 · 下方输入新值即覆盖）</RimTalkWatcher.Settings.KeySet>
+  <RimTalkWatcher.Settings.KeyNotSet>未配置 · 下方输入后自动加密保存</RimTalkWatcher.Settings.KeyNotSet>
+  <RimTalkWatcher.Settings.ClearKey>清空密钥（Player2 回到自动握手 · 本地服务回到无鉴权）</RimTalkWatcher.Settings.ClearKey>
+  <RimTalkWatcher.Settings.CustomApiModel>模型名（本地服务可填占位名）</RimTalkWatcher.Settings.CustomApiModel>
+  <RimTalkWatcher.Settings.CustomApiHint>示例：本地 Player2 = http://localhost:4315（密钥留空，自动从本地应用获取）；Ollama = http://localhost:11434/v1；LM Studio = http://localhost:1234；任意 OpenAI 兼容端点/中转站。密钥明文存储与回显，截图注意打码。改完点「测试 AI」验证。</RimTalkWatcher.Settings.CustomApiHint>
+  <RimTalkWatcher.Settings.CustomApiNotActive>⚠ 端点为空，覆盖未生效——填写端点后自动生效</RimTalkWatcher.Settings.CustomApiNotActive>
+
+  <!-- ====== 常识沉淀（断言层） ====== -->
+  <RimTalkWatcher.Settings.Section.Knowledge>常识沉淀（殖民地持久记忆）</RimTalkWatcher.Settings.Section.Knowledge>
+  <RimTalkWatcher.Settings.EnableKnowledge>从事件中学习常识（规则抽取，零成本）</RimTalkWatcher.Settings.EnableKnowledge>
+  <RimTalkWatcher.Settings.EnableKnowledgeAi>每日 AI 结算昨日事件（每游戏日至多 1 次额外调用）</RimTalkWatcher.Settings.EnableKnowledgeAi>
+
+  <!-- ====== 网页导演台 ====== -->
+  <RimTalkWatcher.Settings.Section.Web>大肥鱼plus（实验性）</RimTalkWatcher.Settings.Section.Web>
+  <RimTalkWatcher.Settings.EnableWeb>启用大肥鱼plus（实验性 · 只绑 127.0.0.1；关闭＝旧轻量模式，常识沉淀与旧事回望不工作）</RimTalkWatcher.Settings.EnableWeb>
+  <RimTalkWatcher.Settings.WebPort>端口</RimTalkWatcher.Settings.WebPort>
+  <RimTalkWatcher.Settings.WebPortDirty>端口停手约半秒后生效（或重拨开关）</RimTalkWatcher.Settings.WebPortDirty>
+  <RimTalkWatcher.Settings.WebUrl>浏览器打开：</RimTalkWatcher.Settings.WebUrl>
+  <RimTalkWatcher.Settings.WebOpen>一键打开导演台网页（默认浏览器）</RimTalkWatcher.Settings.WebOpen>
+</LanguageData>

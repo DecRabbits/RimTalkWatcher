@@ -1,0 +1,8 @@
+obj/
+bin/
+*.pdb
+*.cache
+.workbuddy/
+research/
+_backup/
+Tools/

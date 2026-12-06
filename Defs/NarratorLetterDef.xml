@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <LetterDef>
+    <defName>RimTalkWatcherComment</defName>
+    <label>叙事者评论</label>
+    <letterClass>Letter</letterClass>
+    <bounce>true</bounce>
+    <color>(0.6, 0.6, 0.9)</color>
+    <flashColor>(1, 1, 1)</flashColor>
+    <flashInterval>20</flashInterval>
+  </LetterDef>
+</Defs>

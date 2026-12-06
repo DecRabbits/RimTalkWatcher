@@ -1,0 +1,112 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    多版本构建：通过 -p:GameVersion=1.7 切换（默认 1.6）
+      dotnet build -p:GameVersion=1.6  → net48   → ..\1.6\Assemblies\
+      dotnet build -p:GameVersion=1.7  → net10.0 → ..\1.7\Assemblies\
+    RimWorld 1.7 起引擎从 Unity/Mono 迁移到 Waylith/.NET 10：
+      - 目标框架改为 net10.0（".0" 不能省）
+      - 移除 Unity DLL 引用，改用游戏根目录的 Assembly-CSharp.dll + UnityStubs.dll
+      - Harmony 需使用 Harmony Mod 1.7 文件夹中的 Harmony 3
+  -->
+  <PropertyGroup>
+    <GameVersion Condition="'$(GameVersion)' == ''">1.6</GameVersion>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <AssemblyName>RimTalkWatcher</AssemblyName>
+    <RootNamespace>RimTalkWatcher</RootNamespace>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>12.0</LangVersion>
+    <Optimize>true</Optimize>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <!-- NuGet 依赖（NAudio 等）复制进输出目录，随 mod Assemblies 一起分发 -->
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+
+  <!-- RimWorld 1.6（Unity / .NET Framework 4.8） -->
+  <PropertyGroup Condition="'$(GameVersion)' == '1.6'">
+    <TargetFramework>net48</TargetFramework>
+    <OutputPath>..\1.6\Assemblies\</OutputPath>
+    <DefineConstants>$(DefineConstants);GAME_16</DefineConstants>
+  </PropertyGroup>
+
+  <!-- RimWorld 1.7（Waylith / .NET 10） -->
+  <PropertyGroup Condition="'$(GameVersion)' == '1.7'">
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputPath>..\1.7\Assemblies\</OutputPath>
+    <DefineConstants>$(DefineConstants);GAME_17</DefineConstants>
+  </PropertyGroup>
+
+  <!-- Harmony（1.6 用 Current 文件夹的 Harmony 2；1.7 用 1.7 文件夹的 Harmony 3） -->
+  <ItemGroup>
+    <Reference Include="0Harmony" Condition="'$(GameVersion)' == '1.6'">
+      <HintPath>D:\SteamLibrary\steamapps\workshop\content\294100\2009463077\Current\Assemblies\0Harmony.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="0Harmony" Condition="'$(GameVersion)' == '1.7'">
+      <HintPath>D:\SteamLibrary\steamapps\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- RimWorld 核心 + Unity（仅 1.6；1.7 的 Managed 目录已不存在） -->
+  <ItemGroup Condition="'$(GameVersion)' == '1.6'">
+    <Reference Include="Assembly-CSharp">
+      <HintPath>D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\Assembly-CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>D:\SteamLibrary\steamapps\common\RimWorld\RimWorldWin64_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- RimWorld 1.7 核心：游戏根目录的程序集 + UnityStubs 兼容层 -->
+  <ItemGroup Condition="'$(GameVersion)' == '1.7'">
+    <Reference Include="Assembly-CSharp">
+      <HintPath>D:\SteamLibrary\steamapps\common\RimWorld\Assembly-CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityStubs">
+      <HintPath>D:\SteamLibrary\steamapps\common\RimWorld\UnityStubs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- RimTalk（1.7 下游戏按版本回退加载其 1.6 程序集，两者引用同一 DLL） -->
+  <ItemGroup>
+    <Reference Include="RimTalk">
+      <HintPath>D:\SteamLibrary\steamapps\workshop\content\294100\3551203752\1.6\Assemblies\RimTalk.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- NAudio（朗读播放：netstandard2.0，net48/net10 通用；输出 DLL 随 Assemblies 分发） -->
+  <ItemGroup>
+    <PackageReference Include="NAudio" Version="2.2.1" />
+  </ItemGroup>
+
+  <!-- 网页导演台单页（嵌入 DLL：免随文件分发，双版本通用；DirectorServer 运行时读嵌入资源） -->
+  <ItemGroup>
+    <EmbeddedResource Include="DirectorConsole.html" />
+    <EmbeddedResource Include="splash.css" />
+    <EmbeddedResource Include="splash.js" />
+  </ItemGroup>
+
+  <!-- 系统库（仅 net48 需要显式引用） -->
+  <ItemGroup Condition="'$(GameVersion)' == '1.6'">
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+</Project>
